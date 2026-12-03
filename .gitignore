@@ -1,0 +1,15 @@
+# Build artifacts
+bin/
+*.o
+tests/test_protocol
+
+# Generated output
+output.csv
+test_output.csv
+
+# Local archives
+submission.zip
+submission/
+
+# OS / Editor files
+.DS_Store
